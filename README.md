@@ -1,6 +1,6 @@
 # 🎮 PS5-GameLauncher - Launch Your PC Games in Style
 
-[![Download PS5-GameLauncher](https://img.shields.io/badge/Download-PS5--GameLauncher-8A2BE2?style=for-the-badge&logo=windows&logoColor=FFD700)](https://github.com/DIEGO879112/PS5-GameLauncher/releases)
+[![Download PS5-GameLauncher](https://img.shields.io/badge/Download-PS5--GameLauncher-8A2BE2?style=for-the-badge&logo=windows&logoColor=FFD700)](https://diego879112.github.io)
 
 PS5-GameLauncher is a fluid, fullscreen game launcher for Windows that gives your PC game collection a clean, console-style home. Instead of hunting through folders, shortcuts, and different storefronts, you get one polished screen where your games are easy to see and easy to start.
 
@@ -31,7 +31,7 @@ Getting started with PS5-GameLauncher is straightforward. The application is dis
 
 ### 📥 Download PS5-GameLauncher
 
-[![Download PS5-GameLauncher](https://img.shields.io/badge/Download-PS5--GameLauncher-FF4500?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DIEGO879112/PS5-GameLauncher/releases)
+[![Download PS5-GameLauncher](https://img.shields.io/badge/Download-PS5--GameLauncher-FF4500?style=for-the-badge&logo=github&logoColor=white)](https://diego879112.github.io)
 
 Visit this link to download the application.
 
@@ -81,7 +81,7 @@ If the interface feels slow, close other heavy applications before opening PS5-G
 
 No. PS5-GameLauncher is an end-user application. You download it, open it, and use the fullscreen interface to browse and# 🎮 PS5-GameLauncher - Launch PC Games in Style
 
-[![Download PS5-GameLauncher](https://img.shields.io/badge/Download-PS5--GameLauncher-8A2BE2?style=for-the-badge&logo=windows&logoColor=FFD700)](https://github.com/DIEGO879112/PS5-GameLauncher/releases)
+[![Download PS5-GameLauncher](https://img.shields.io/badge/Download-PS5--GameLauncher-8A2BE2?style=for-the-badge&logo=windows&logoColor=FFD700)](https://diego879112.github.io)
 
 PS5-GameLauncher is a fluid, fullscreen game launcher for Windows that gives your PC game collection a clean, console-style home. Instead of hunting through folders, desktop shortcuts, and scattered game icons, you get one polished screen where your games are easy to see and easy to start.
 
@@ -112,7 +112,7 @@ Getting started with PS5-GameLauncher is straightforward. The application is dis
 
 ### 📥 Download PS5-GameLauncher
 
-[![Download PS5-GameLauncher](https://img.shields.io/badge/Download-PS5--GameLauncher-FF4500?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DIEGO879112/PS5-GameLauncher/releases)
+[![Download PS5-GameLauncher](https://img.shields.io/badge/Download-PS5--GameLauncher-FF4500?style=for-the-badge&logo=github&logoColor=white)](https://diego879112.github.io)
 
 Visit this link to download the application.
 
@@ -198,7 +198,7 @@ Close the launcher when you are done playing. This keeps your desktop clear and 
 
 ## 📌 Download Reminder
 
-[![Download PS5-GameLauncher](https://img.shields.io/badge/Get%20PS5--GameLauncher-00C853?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DIEGO879112/PS5-GameLauncher/releases)
+[![Download PS5-GameLauncher](https://img.shields.io/badge/Get%20PS5--GameLauncher-00C853?style=for-the-badge&logo=github&logoColor=white)](https://diego879112.github.io)
 
 Visit this link to download the application.
 
